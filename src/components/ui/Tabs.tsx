@@ -51,4 +51,4 @@ const TabsContent = forwardRef<
 ));
 TabsContent.displayName = Content.displayName;
 
-export { Tabs, TabsList, TabsTrigger, TabsContent };
+export { Tabs, TabsContent, TabsList, TabsTrigger };
